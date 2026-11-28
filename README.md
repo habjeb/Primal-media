@@ -113,6 +113,17 @@ npm run brand
 
 Le script `scripts/brand-assets.mjs` recadre le logo et produit `src/assets/brand/logo.png` (en-tête, pied de page, images de partage), `public/favicon-32.png`, `public/favicon-192.png`, `public/apple-touch-icon.png` (fond sombre, iOS ne gère pas la transparence) et `public/logo-512.png` (logo éditeur des données structurées). L’image de partage par défaut (`/og/site.jpg`) est générée au build.
 
+## Mobile
+
+Le site est pensé d’abord pour le téléphone. Règles à garder quand on ajoute un composant :
+
+- **Pas de défilement horizontal de la page**, de 320 px de large (petits téléphones) à 414 px. Les bandes qui débordent (menu, pastilles, stories) défilent dans leur propre conteneur ; un fondu sur le bord signale la suite (`src/scripts/scrollers.ts`).
+- **Cibles tactiles d’au moins 24 × 24 px** (critère WCAG 2.2 2.5.8) ; 40 à 44 px pour le menu, les pastilles et les boutons.
+- **Texte d’au moins 12 px**, y compris les petits libellés en capitales.
+- **En-tête** : sur mobile, la ligne du logo défile avec la page et seul le menu reste collé en haut.
+- **Tableaux d’article** : sous 600 px, chaque ligne devient une fiche, avec le titre de colonne devant chaque valeur (`src/scripts/tables.ts`, tableaux d’au moins trois colonnes avec en-tête).
+- **Polices** : les quatre fichiers du premier écran sont préchargés (`BaseLayout.astro`). Sans ça, les titres changent de largeur au chargement de la police et la page se décale.
+
 ## Couleurs
 
 La base reprend l’identité Primal : noir, blanc, argent. Le média y ajoute une seule couleur signature, le turquoise `#3cc8b4`, repris des fleurs du rashguard « The Beast in Me ».

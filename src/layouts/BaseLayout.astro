@@ -10,6 +10,12 @@ import '@fontsource/source-sans-3/latin-ext-400.css';
 import '@fontsource/source-sans-3/latin-ext-600.css';
 import '@fontsource/source-sans-3/latin-ext-700.css';
 import '../styles/global.css';
+// Polices du premier écran, préchargées : elles arrivent avant le premier affichage, ce qui évite que
+// les titres changent de largeur (et décalent la page) quand la police remplace celle de secours.
+import barlow800 from '@fontsource/barlow-condensed/files/barlow-condensed-latin-800-normal.woff2?url';
+import barlow700 from '@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2?url';
+import sans400 from '@fontsource/source-sans-3/files/source-sans-3-latin-400-normal.woff2?url';
+import sans700 from '@fontsource/source-sans-3/files/source-sans-3-latin-700-normal.woff2?url';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import { withBase } from '../lib/paths';
@@ -55,6 +61,7 @@ const json = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : undefine
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {[barlow800, barlow700, sans400, sans700].map((font) => <link rel="preload" href={font} as="font" type="font/woff2" crossorigin />)}
     <link rel="icon" href={withBase('/favicon-32.png')} type="image/png" sizes="32x32" />
     <link rel="icon" href={withBase('/favicon-192.png')} type="image/png" sizes="192x192" />
     <link rel="apple-touch-icon" href={withBase('/apple-touch-icon.png')} />
@@ -91,6 +98,8 @@ const json = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : undefine
     </main>
     <Footer />
     <script>
+      import '../scripts/scrollers';
+      import '../scripts/tables';
       import { formatRelative } from '../lib/dates';
 
       const refresh = () => {

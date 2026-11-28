@@ -36,7 +36,8 @@
   --display: "Barlow Condensed", "Arial Narrow", Impact, sans-serif;
   --sans: "Source Sans 3", "Segoe UI", sans-serif;
   --max: 1240px;
-  --header: 6.15rem;
+  --header: 6.15rem;          /* hauteur de l’en-tête collé en haut (repère pour les éléments collants) */
+  --header-row: 3.4rem;       /* ligne du logo */
   color-scheme: dark;
 }
 
@@ -104,7 +105,7 @@ h1, h2, h3, p { overflow-wrap: anywhere; }
   top: 0;
   z-index: 30;
   background: rgb(22 23 27 / 0.92);
-  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--line);
 }
 
@@ -115,7 +116,7 @@ h1, h2, h3, p { overflow-wrap: anywhere; }
   gap: 0.75rem;
 }
 
-.header-row { min-height: 3.4rem; justify-content: space-between; }
+.header-row { min-height: var(--header-row); justify-content: space-between; }
 
 .logo {
   display: inline-flex;
@@ -451,7 +452,7 @@ h1, h2, h3, p { overflow-wrap: anywhere; }
 .badge, .duration {
   position: absolute;
   z-index: 2;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -459,7 +460,7 @@ h1, h2, h3, p { overflow-wrap: anywhere; }
 
 .badge { border-radius: 999px; padding: 0.2rem 0.5rem; }
 
-.badge.cat { top: 0.6rem; left: 0.6rem; background: rgb(17 17 19 / 0.72); color: var(--text); border: 1px solid rgb(255 255 255 / 0.28); backdrop-filter: blur(6px); }
+.badge.cat { top: 0.6rem; left: 0.6rem; background: rgb(17 17 19 / 0.72); color: var(--text); border: 1px solid rgb(255 255 255 / 0.28); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
 
 .badge.ex {
   top: 0.6rem;
@@ -912,7 +913,7 @@ a.corner:hover strong { color: var(--accent); }
 .corner .rec { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 0.9rem; }
 
 .win-tag {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -1163,7 +1164,7 @@ html:not(.js) [data-cal-chips] { display: none; }
   font-variant-numeric: tabular-nums;
 }
 
-.cd-unit span { color: var(--faint); font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.cd-unit span { color: var(--faint); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; }
 
 .cd-done { grid-column: 1 / -1; margin: 0; color: var(--brand); font-weight: 700; }
 
@@ -1212,7 +1213,7 @@ html:not(.js) [data-cal-chips] { display: none; }
 
 .cal-date strong { font-family: var(--display); font-weight: 800; font-size: 2.4rem; line-height: 0.95; }
 
-.cal-wd, .cal-mo { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; color: var(--muted); }
+.cal-wd, .cal-mo { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.08em; color: var(--muted); }
 
 .cal-mo { color: var(--accent); }
 
@@ -1236,7 +1237,7 @@ html:not(.js) [data-cal-chips] { display: none; }
 .cal-meta a { color: var(--text); font-weight: 700; text-decoration: none; }
 
 .cal-disc {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -1539,8 +1540,105 @@ html:not(.js) [data-roster-tools] { display: none; }
 
 .xpost button { font: inherit; cursor: pointer; }
 
-.xpost .btn-light, .xpost .btn-ghost { font-size: 0.72rem; }
+.xpost .btn-light, .xpost .btn-ghost { font-size: 0.75rem; }
 
 .xpost .btn-ghost { background: transparent; }
 
 .org-social { margin: 0 0 1rem; color: var(--muted); font-weight: 700; }
+
+/* ---------- Mobile ----------
+   Repères : le critère WCAG 2.2 « taille de la cible (minimum) » (2.5.8, niveau AA) demande au moins
+   24 × 24 px par cible tactile ; les recommandations d’Apple (44 pt) et de Material Design (48 dp) visent
+   plus grand pour les commandes principales. */
+
+/* Bandes qui défilent à l’horizontale (menu, pastilles, stories) : un fondu sur le bord indique
+   qu’il reste des éléments à voir. Classes posées par src/scripts/scrollers.ts. */
+.fade-r {
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2.75rem), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 2.75rem), transparent);
+}
+.fade-l {
+  -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 2.75rem), transparent);
+  mask-image: linear-gradient(to left, #000 calc(100% - 2.75rem), transparent);
+}
+.fade-l.fade-r {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 2.75rem, #000 calc(100% - 2.75rem), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 2.75rem, #000 calc(100% - 2.75rem), transparent);
+}
+
+/* Petits liens isolés : au moins 24 px de haut. */
+.channel-line .name,
+.cal-meta a,
+.next-event-all,
+.block-head a,
+.footer-links a,
+.footer-publisher a,
+.crumbs a {
+  display: inline-block;
+  min-width: 1.5rem;
+  padding-block: 0.25rem;
+}
+.footer-links { gap: 0.1rem; }
+
+@media (max-width: 799px) {
+  /* En-tête : la ligne du logo défile avec la page, le menu reste collé en haut de l’écran. */
+  :root { --header: 2.85rem; }
+  .site-header { top: calc(-1 * var(--header-row)); background: rgb(22 23 27 / 0.98); }
+  .header-row { height: var(--header-row); min-height: 0; }
+  .nav-links { padding-bottom: 0; scroll-snap-type: x proximity; }
+  .nav-links li { scroll-snap-align: start; }
+  .nav-links a { padding: 0.7rem 0.75rem 0.85rem; }
+
+  /* Pastilles de filtre : cibles plus hautes, défilement sans barre visible. */
+  .chips { scrollbar-width: none; }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip { min-height: 2.5rem; display: inline-flex; align-items: center; }
+
+  /* Boutons d’action (carte complète, billetterie…) : 40 px de haut au moins. */
+  .btn-light, .btn-ghost { min-height: 2.5rem; display: inline-flex; align-items: center; }
+
+  /* Combats : moins d’espace sous les noms. */
+  .bout .method { margin-top: 0.35rem; }
+}
+
+/* Tableaux d’article sur petit écran : chaque ligne devient une fiche, avec le titre de colonne
+   devant chaque valeur. Les rôles ARIA (posés par src/scripts/tables.ts) gardent la structure de
+   tableau pour les lecteurs d’écran malgré le changement d’affichage. */
+@media (max-width: 599px) {
+  .prose table.stack,
+  .prose table.stack tbody,
+  .prose table.stack tr,
+  .prose table.stack td { display: block; width: 100%; }
+  .prose table.stack thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .prose table.stack tr {
+    margin: 0 0 0.6rem;
+    padding: 0.55rem 0.8rem;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--card);
+  }
+  .prose table.stack td {
+    display: grid;
+    grid-template-columns: 6.5rem minmax(0, 1fr);
+    gap: 0.6rem;
+    padding: 0.25rem 0;
+    border: 0;
+  }
+  .prose table.stack td::before {
+    content: attr(data-label);
+    color: var(--faint);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding-top: 0.2rem;
+  }
+  .prose table.stack td:first-child { font-weight: 800; color: var(--text); }
+}
