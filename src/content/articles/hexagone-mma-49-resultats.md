@@ -14,10 +14,16 @@ tags:
   - hexagone-mma
   - resultats
   - rennes
+video:
+  provider: youtube
+  id: zh9tMozQU6U
+  duration: "12:53"
 example: false
 ---
 
 L’expérience a parlé en Bretagne. Vendredi 27 novembre 2026 à la Glaz Arena de Cesson-Sévigné (Rennes), pour la première venue d’HEXAGONE MMA dans la région, **Davy Gallon** a battu **Théo Ulrich** par décision unanime au terme des cinq rounds. À 37 ans, le Normand inflige à Ulrich la première défaite de sa carrière professionnelle (8-1), porte son propre bilan à 25-10-2 et remporte le tournoi des poids légers (−70 kg) doté de 100 000 €.
+
+*En vidéo ci-dessus : le résumé du combat publié par RMC Sport Combat (« Hexagone MMA : Davy Gallon vs Theo Ulrich, les 100.000 euros au bout du suspense »).*
 
 https://x.com/HexagoneMma/status/2126599679395725494
 
@@ -49,6 +55,7 @@ En ouverture de soirée, **Kalim Mastouri** a réussi ses débuts professionnels
 
 ## Sources
 
+- RMC Sport Combat (YouTube), [« Hexagone MMA : Davy Gallon vs Theo Ulrich, les 100.000 euros au bout du suspense »](https://www.youtube.com/watch?v=zh9tMozQU6U), 28 novembre 2026
 - ActuMMA, [« Hexagone MMA 49 Théo Ulrich vs Davy Gallon tournoi 100k – tous les résultats »](https://www.actumma.com/hexagone-mma-49-theo-ulrich-vs-davy-gallon-tournoi-100k-tous-les-resultats/195374/), 28 novembre 2026
 - Boxemag, [« Résumé vidéo : Davy Gallon vs Théo Ulrich en finale du tournoi Hexagone MMA »](https://boxemag.ouest-france.fr/mma/resume-video-davy-gallon-vs-theo-ulrich-en-finale-du-tournoi-hexagone-mma/), 28 novembre 2026
 - Publications officielles de [@HexagoneMma](https://x.com/HexagoneMma) et [@RMCSportCombat](https://x.com/RMCSportCombat) sur X, 27 et 28 novembre 2026
