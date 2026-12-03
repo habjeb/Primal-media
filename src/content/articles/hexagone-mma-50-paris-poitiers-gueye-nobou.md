@@ -1,6 +1,6 @@
 ---
-title: "Hexagone MMA 50 : Mouhamed Gueye face à Danny Hartwell (5-1) à Paris ; Axel Nobou contre Élie Caille (8-3) à Poitiers"
-description: "HEXAGONE MMA lance son calendrier 2027 en France avec deux affiches officialisées : le Sénégalais invaincu Mouhamed Gueye contre Danny Hartwell le 8 janvier au Zénith de Paris, puis Axel Nobou face à Élie Caille le 6 février à Poitiers."
+title: "Hexagone MMA 50 : Samba Sima pour le titre à Paris, Oliver Buendia et Gueye au programme ; Boughanem et Nobou à Poitiers"
+description: "HEXAGONE MMA enrichit ses deux premiers rendez-vous de 2027 : Samba Sima vs Batsukh Uuganbayar (−57 kg), Mouhamed Gueye vs Danny Hartwell et Oliver Buendia vs William Sifran le 8 janvier à Paris ; Yassine Boughanem vs Mahamadou Soukouna et Axel Nobou vs Élie Caille le 6 février à Poitiers."
 pubDate: 2026-11-30T11:50:00+01:00
 author: Rédaction Primal Média
 category: MMA
@@ -9,7 +9,7 @@ section: fight
 spotlight: false
 organisation: hexagone-mma
 event: hexagone-mma-50-paris
-coverName: Mouhamed Gueye
+coverName: Hexagone 50 & 51
 tags:
   - hexagone-mma
   - paris
@@ -17,17 +17,27 @@ tags:
 example: false
 ---
 
-Au lendemain d’Hexagone MMA 49 à Rennes, l’organisation prépare déjà la suite de son début d’année 2027. Ce week-end, la ligue a officialisé deux combats pour ses étapes de **Paris** (8 janvier) et de **Poitiers** (6 février).
+HEXAGONE MMA multiplie les annonces pour lancer son calendrier 2027 en France, avec déjà trois combats confirmés pour **Paris** (8 janvier) et deux affiches chez les poids welters pour **Poitiers** (6 février).
 
-## Hexagone MMA 50 à Paris : Mouhamed Gueye contre Danny Hartwell (−93 kg)
+## Hexagone MMA 50 à Paris (8 janvier) : titre pour Samba Sima, débuts d’Oliver Buendia et choc Gueye vs Hartwell
 
-Le **vendredi 8 janvier 2027**, HEXAGONE MMA retrouvera le **Zénith Paris – La Villette** pour sa 50e édition numérotée. L’organisation y mettra en scène le Sénégalais **Mouhamed Gueye** — présenté à 1,99 m, 23 ans et toujours invaincu — face à l’Anglais **Danny Hartwell** (5-1, passé notamment par le Cage Warriors) dans un combat des poids mi-lourds (−93 kg).
+Le **vendredi 8 janvier 2027**, au **Zénith Paris – La Villette**, **Samba Sima** (3-1) disputera la ceinture des poids mouches (−57 kg) face au Mongol **Batsukh Uuganbayar** (5-1), ancien combattant d’ARES, dans la foulée de sa tentative manquée chez les −61 kg face à Léopold Goi en octobre. La ligue rappelle également sur cette carte l’affiche *Kobakhidze vs Lapilus* pour la ceinture des −66 kg.
+
+Deux autres combats ont été officialisés pour cette 50e édition :
+- **Poids mi-lourds (−93 kg)** : le Sénégalais **Mouhamed Gueye** (1,99 m, 23 ans, toujours invaincu) affrontera l’Anglais **Danny Hartwell** (5-1, passé par le Cage Warriors).
+- **Poids moyens (−84 kg)** : la recrue espagnole **Oliver Buendia** (0-0 en pro ; 14-4 en amateur, triple champion d’Espagne et vice-champion d’Europe IMMAF 2026) fera ses débuts professionnels contre le Marseillais **William Sifran**, auteur de deux victoires en deux apparitions chez HEXAGONE MMA.
+
+https://x.com/HexagoneMma/status/2127422572098728388
+
+https://x.com/HexagoneMma/status/2127748123992678803
 
 https://x.com/HexagoneMma/status/2127029050052882794
 
-## Poitiers le 6 février : Axel Nobou face à Élie Caille (−77 kg)
+## Poitiers le 6 février : débuts de Yassine Boughanem et Nobou vs Caille (−77 kg)
 
-Un mois plus tard, le **samedi 6 février 2027**, la ligue prendra la direction de l’**Arena Futuroscope** de Poitiers (un rendez-vous titré *Hexagone 51* sur l’affiche de l’annonce). Chez les poids welters (−77 kg), **Axel Nobou** (5-6 selon sa fiche sur hexagonemma.fr, quatre succès en six apparitions dans l’organisation) affrontera **Élie Caille** (8-3), victorieux à Toulouse lors d’Hexagone MMA 47 en septembre dernier.
+Un mois plus tard, le **samedi 6 février 2027**, la ligue prendra la direction de l’**Arena Futuroscope** de Poitiers (*Hexagone 51* sur les visuels officiels) avec deux combats en poids welters (−77 kg) :
+- **Yassine « Choco Montana » Boughanem** (3-1 en MMA pro, ex-champion du monde WBC Muaythai et frère cadet de Youssef Boughanem) fera ses débuts dans l’organisation face à **Mahamadou Soukouna** (Karaté Bushido, 2 décembre).
+- **Axel Nobou** (5-6 selon sa fiche sur hexagonemma.fr, quatre succès en six combats dans l’organisation) affrontera **Élie Caille** (8-3), victorieux à Toulouse lors d’Hexagone MMA 47 en septembre dernier.
 
 https://x.com/HexagoneMma/status/2126736180746047782
 
@@ -38,8 +48,9 @@ https://x.com/HexagoneMma/status/2126736180746047782
 
 ## Sources
 
-- Publications et visuels officiels de [@HexagoneMma](https://x.com/HexagoneMma) sur X : Mouhamed Gueye vs Danny Hartwell ([29 novembre 2026](https://x.com/HexagoneMma/status/2127029050052882794)) et Axel Nobou vs Élie Caille ([28 novembre 2026](https://x.com/HexagoneMma/status/2126736180746047782))
+- Publications et visuels officiels de [@HexagoneMma](https://x.com/HexagoneMma) sur X : Samba Sima vs Batsukh Uuganbayar ([30 novembre 2026](https://x.com/HexagoneMma/status/2127422572098728388)), Oliver Buendia vs William Sifran ([1er décembre 2026](https://x.com/HexagoneMma/status/2127748123992678803)), Mouhamed Gueye vs Danny Hartwell ([29 novembre 2026](https://x.com/HexagoneMma/status/2127029050052882794)) et Axel Nobou vs Élie Caille ([28 novembre 2026](https://x.com/HexagoneMma/status/2126736180746047782))
+- Karaté Bushido, [« Samba Sima de retour à l’Hexagone MMA pour une ceinture »](https://karatebushido.com/articles/samba-sima-de-retour-a-lhexagone-mma-pour-une-ceinture/) (30 novembre 2026) et [« Yassine Boughanem fera ses débuts à l’Hexagone MMA le 6 février ! »](https://karatebushido.com/articles/yassine-boughanem-fera-ses-debuts-a-lhexagone-mma-le-6-fevrier/) (2 décembre 2026)
 - Calendrier et fiches combattants sur [hexagonemma.fr](https://www.hexagonemma.fr/evenements/)
 - Billetterie officielle Tal’Ticket pour [Paris (8 janvier 2027)](https://www.talticket.com/evenement/hexagone-mma-winamax-paris-8-janvier-2027) et [Poitiers (6 février 2027)](https://www.talticket.com/evenement/hexagone-mma-winamax-poitiers-2027)
 
-Pages consultées le 30 novembre 2026.
+Pages consultées du 30 novembre au 3 décembre 2026.

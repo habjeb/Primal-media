@@ -1,6 +1,6 @@
 ---
 title: "ARES 47 — Marseille"
-description: "ARES revient au Palais des Sports de Marseille avec Walid Masmoudi contre Ghilas Oudelha pour la ceinture des légers, Vincent Del Guerra face à Chequina Noso Pedro, Melissa Nebbache contre Lucie Ricignuolo, Abdoulaye Dione contre Ulysse Ndong et Corentin Roux face à Ibrahima N’diaye."
+description: "ARES revient au Palais des Sports de Marseille avec Walid Masmoudi contre Ghilas Oudelha pour la ceinture des légers, Vincent Del Guerra face à Chequina Noso Pedro, Jimmy Vienot contre Title Chai, Melissa Nebbache contre Lucie Ricignuolo, Abdoulaye Dione contre Ulysse Ndong et Corentin Roux face à Ibrahima N’diaye."
 date: 2027-01-16T19:30:00+01:00
 headline: "Walid Masmoudi vs Ghilas Oudelha"
 city: Marseille
@@ -19,6 +19,11 @@ fights:
     blue: Ghilas Oudelha
     blueRecord: "16-8"
     main: true
+  - weightClass: "Poids welters (−77 kg)"
+    red: Jimmy Vienot
+    redRecord: "3-1"
+    blue: Title Chai
+    blueRecord: "4-4-1"
   - weightClass: "Poids intermédiaire (80 kg)"
     red: Vincent Del Guerra
     redRecord: "35-22-1"
@@ -41,8 +46,8 @@ fights:
     blueRecord: "3-3"
 ---
 
-Première soirée ARES de 2027, au Palais des Sports de Marseille. Le site officiel annonce **Walid Masmoudi** contre **Ghilas Oudelha** pour la ceinture des poids légers en tête d’affiche. Fin novembre, l’organisation a également officialisé **Vincent Del Guerra** face à **Chequina Noso Pedro** (80 kg), **Melissa Nebbache** contre **Lucie Ricignuolo** (poids mouches), **Abdoulaye Dione** (2-2) face à **Ulysse Ndong** (3-2) en poids plumes (−66 kg) et les débuts de **Corentin Roux** (2-0) contre **Ibrahima N’diaye** (3-3) en poids coqs (−61 kg). Tapology et Sherdog ajoutent un combat de titre des poids mouches entre Akhmed Amaev (6-0) et Sami Yahia (14-6), non encore repris dans les visuels récents de la ligue.
+Première soirée ARES de 2027, au Palais des Sports de Marseille. Le site officiel annonce **Walid Masmoudi** contre **Ghilas Oudelha** pour la ceinture des poids légers en tête d’affiche. Fin novembre et début décembre, l’organisation a également officialisé **Vincent Del Guerra** face à **Chequina Noso Pedro** (80 kg), **Melissa Nebbache** contre **Lucie Ricignuolo** (poids mouches), **Abdoulaye Dione** (2-2) face à **Ulysse Ndong** (3-2) en poids plumes (−66 kg), les débuts de **Corentin Roux** (2-0) contre **Ibrahima N’diaye** (3-3) en poids coqs (−61 kg), ainsi que le duel de strikers en poids welters (−77 kg) entre **Jimmy Vienot** (3-1) et **Title Chai** (4-4-1). Tapology et Sherdog ajoutent un combat de titre des poids mouches entre Akhmed Amaev (6-0) et Sami Yahia (14-6), non encore repris dans les visuels récents de la ligue.
 
 La date et l’horaire retenus sont ceux du site officiel de la ligue : samedi 16 janvier 2027 à 19 h 30.
 
-Sources : [aresfighting.com](https://www.aresfighting.com/fr/events/), publications officielles de [@ares_fighting](https://x.com/ares_fighting) (23, 25, [28](https://x.com/ares_fighting/status/2126652228974845981) et [29 novembre 2026](https://x.com/ares_fighting/status/2127127649956847965)), [Tapology](https://www.tapology.com/fightcenter/promotions/3121-ares-fighting-championship-afc) et [Sherdog](https://www.sherdog.com/events/ARES-47-Masmoudi-vs-Oudelha-115377), consultés jusqu’au 30 novembre 2026.
+Sources : [aresfighting.com](https://www.aresfighting.com/fr/events/), publications officielles de [@ares_fighting](https://x.com/ares_fighting) (23, 25, [28](https://x.com/ares_fighting/status/2126652228974845981), [29 novembre](https://x.com/ares_fighting/status/2127127649956847965) et [2 décembre 2026](https://x.com/ares_fighting/status/2128173596967096330)), [Tapology](https://www.tapology.com/fightcenter/promotions/3121-ares-fighting-championship-afc) et [Sherdog](https://www.sherdog.com/events/ARES-47-Masmoudi-vs-Oudelha-115377), consultés jusqu’au 3 décembre 2026.
