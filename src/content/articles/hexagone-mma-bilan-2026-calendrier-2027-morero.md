@@ -30,6 +30,10 @@ Pour **2027**, HEXAGONE MMA annonce **18 dates à travers la France**, à compte
 
 https://x.com/HexagoneMma/status/2128173272260829303
 
+Le 4 décembre, la ligue a ensuite officialisé sa **première venue à Montbéliard** : une soirée **HEXAGONE MMA Series Winamax** le **vendredi 23 avril 2027** à **L’Axone**, date déjà inscrite sur le calendrier publié deux jours plus tôt. L’heure de début et la carte des combats n’ont pas encore été communiquées. La billetterie est ouverte sur Tal’Ticket.
+
+https://x.com/HexagoneMma/status/2128851056499048589
+
 ## Yoan Morero (15-3 amateur) rejoint l’organisation
 
 La veille, le 1er décembre, la ligue a officialisé la signature d’un contrat professionnel multifight pour **Yoan Morero**. Passé par l’émission *L’Arène* sur Netflix, le Français arrive avec un bilan amateur de **15 victoires pour 3 défaites**, marqué notamment par un titre au Coliseum, un titre de champion de France 2025 et une médaille de bronze aux championnats du monde IMMAF 2025. Aucune date ni adversaire n’a encore été communiqué pour ses débuts dans la cage.
@@ -38,7 +42,7 @@ https://x.com/HexagoneMma/status/2127714178181787987
 
 ## Sources
 
-- Publications officielles de [@HexagoneMma](https://x.com/HexagoneMma) sur X : bilan 2026 et calendrier 2027 ([2 décembre 2026](https://x.com/HexagoneMma/status/2128173272260829303)) et signature de Yoan Morero ([1er décembre 2026](https://x.com/HexagoneMma/status/2127714178181787987))
-- Calendrier sur [hexagonemma.fr](https://www.hexagonemma.fr/evenements/)
+- Publications officielles de [@HexagoneMma](https://x.com/HexagoneMma) sur X : première à Montbéliard, L’Axone ([4 décembre 2026](https://x.com/HexagoneMma/status/2128851056499048589)), bilan 2026 et calendrier 2027 ([2 décembre 2026](https://x.com/HexagoneMma/status/2128173272260829303)) et signature de Yoan Morero ([1er décembre 2026](https://x.com/HexagoneMma/status/2127714178181787987))
+- Calendrier sur [hexagonemma.fr](https://www.hexagonemma.fr/evenements/) et [billetterie officielle Tal’Ticket](https://www.talticket.com/evenement/hexagone-mma-series-winamax-montbeliard-axone)
 
-Pages consultées le 3 décembre 2026.
+Pages consultées du 3 au 6 décembre 2026.

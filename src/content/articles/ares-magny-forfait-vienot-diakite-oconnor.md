@@ -23,9 +23,11 @@ ARES a actualisé coup sur coup ses cartes de décembre, janvier et février, en
 
 Vainqueur de *L’Arène* sur Netflix, **Jean Magny** ne disputera pas ses débuts professionnels le vendredi 11 décembre à l’Adidas Arena. D’après Karaté Bushido (2 décembre), citant une annonce d’ARES sur Instagram, il a déclaré forfait et son combat chez les poids welters (−77 kg) contre l’Italien **Kevin Cadoni** est annulé, sans remplaçant annoncé à ce stade.
 
-La soirée conserve le main event entre **Alexis « Barboza » Nicolas** (2-0) et **Bilal Bakhouche-Chareuf**, ainsi que le combat pour la ceinture vacante des poids pailles féminins (−52 kg) entre **Jade Jorand** et **Kinga Jendrasik**, confirmé en **co-main event**. L’organisation a également ajouté en poids plumes (−66 kg) **Akram Nasri** (3-1, trois soumissions) face à **Ludovic Agoué** (0-2).
+La soirée conserve le main event entre **Alexis « Barboza » Nicolas** (2-0) et **Bilal Bakhouche-Chareuf**, ainsi que le combat pour la ceinture vacante des poids pailles féminins (−52 kg), confirmé en **co-main event** : initialement annoncé face à **Kinga Jendrasik**, **Jade Jorand** (5-3) affrontera finalement **Noelle Grandjean** (5-3), d’après l’affiche officielle publiée le 3 décembre. L’organisation a également ajouté en poids plumes (−66 kg) **Akram Nasri** (3-1, trois soumissions) face à **Ludovic Agoué** (0-2).
 
 https://x.com/ares_fighting/status/2127443854832107916
+
+https://x.com/ares_fighting/status/2128544251264799161
 
 ## ARES 47 (16 janvier, Marseille) : Jimmy Vienot contre Title Chai
 
@@ -40,6 +42,6 @@ Cité le 2 décembre par Karaté Bushido d’après une annonce d’ARES sur Ins
 ## Sources
 
 - Karaté Bushido, [« Jean Magny forfait : le vainqueur de L’Arène ne fera pas ses débuts pros à l’ARES 46 »](https://karatebushido.com/articles/jean-magny-forfait-le-vainqueur-de-larene-ne-fera-pas-ses-debuts-pros-a-lares-46/) et [« ARES : Modibo Diakité défiera Josh O’Connor pour le titre des poids plumes »](https://karatebushido.com/articles/ares-modibo-diakite-defiera-josh-oconnor-pour-le-titre-des-poids-plumes/), 2 décembre 2026
-- Publications officielles de [@ares_fighting](https://x.com/ares_fighting) sur X : Vienot vs Title Chai ([2 décembre 2026](https://x.com/ares_fighting/status/2128173596967096330)), Nasri vs Agoué ([30 novembre 2026](https://x.com/ares_fighting/status/2127443854832107916)) et Jade Jorand en co-main event ([30 novembre 2026](https://x.com/ares_fighting/status/2127360142190493795))
+- Publications officielles de [@ares_fighting](https://x.com/ares_fighting) sur X : Jorand vs Grandjean ([3 décembre 2026](https://x.com/ares_fighting/status/2128544251264799161)), Vienot vs Title Chai ([2 décembre 2026](https://x.com/ares_fighting/status/2128173596967096330)), Nasri vs Agoué ([30 novembre 2026](https://x.com/ares_fighting/status/2127443854832107916)) et Jade Jorand en co-main event ([30 novembre 2026](https://x.com/ares_fighting/status/2127360142190493795))
 
-Pages consultées le 3 décembre 2026.
+Pages consultées du 3 au 6 décembre 2026.

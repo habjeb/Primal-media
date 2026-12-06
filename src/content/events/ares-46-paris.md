@@ -1,8 +1,8 @@
 ---
 title: "ARES 46 — Paris"
-description: "Dernière soirée ARES de 2026 à l’Adidas Arena : Alexis « Barboza » Nicolas contre Bilal Bakhouche-Chareuf, Jade Jorand vs Kinga Jendrasik pour le titre des −52 kg en co-main event, et les débuts pros d’Assita Ouattara."
+description: "Dernière soirée ARES de 2026 à l’Adidas Arena : Alexis « Barboza » Nicolas contre Bilal Bakhouche-Chareuf en main event, Jade Jorand vs Noelle Grandjean pour le titre des −52 kg, et les débuts pros d’Assita Ouattara."
 date: 2026-12-11T19:30:00+01:00
-headline: "Alexis Nicolas vs Bilal Bakhouche-Chareuf · Jade Jorand pour le titre"
+headline: "Alexis Nicolas vs Bilal Bakhouche-Chareuf · Jade Jorand vs Noelle Grandjean pour le titre"
 city: Paris
 venue: Adidas Arena
 organisation: ares-fighting
@@ -20,7 +20,9 @@ fights:
     main: true
   - weightClass: "Poids pailles (−52 kg) · titre ARES · co-main event"
     red: Jade Jorand
-    blue: Kinga Jendrasik
+    redRecord: "5-3"
+    blue: Noelle Grandjean
+    blueRecord: "5-3"
   - weightClass: "Poids légers (−70 kg)"
     red: Bogdan Ozdoev
     blue: Axel Djarallah
@@ -48,8 +50,8 @@ fights:
     blue: Natasha Pazarioti
 ---
 
-ARES boucle son année 2026 à l’Adidas Arena, trois semaines après ARES 45. La soirée est menée par **Alexis « Barboza » Nicolas** (2-0) contre **Bilal Bakhouche-Chareuf**, avec en co-main event la ceinture vacante des poids pailles féminins (**Jade Jorand vs Kinga Jendrasik**). Le 30 novembre, l’organisation a ajouté l’affiche des poids plumes (−66 kg) entre **Akram Nasri** (3-1) et **Ludovic Agoué** (0-2).
+ARES boucle son année 2026 à l’Adidas Arena, trois semaines après ARES 45. La soirée est menée par **Alexis « Barboza » Nicolas** (2-0) contre **Bilal Bakhouche-Chareuf**. Le combat pour la ceinture des poids pailles féminins, initialement annoncé face à **Kinga Jendrasik** en co-main event, opposera finalement **Jade Jorand** (5-3) à **Noelle Grandjean** (5-3), selon l’annonce et l’affiche officielles d’ARES du 3 décembre. Le 30 novembre, l’organisation a également ajouté l’affiche des poids plumes (−66 kg) entre **Akram Nasri** (3-1) et **Ludovic Agoué** (0-2).
 
 Initialement prévu pour ses débuts professionnels face à **Kevin Cadoni**, le vainqueur de *L’Arène* **Jean Magny** a déclaré forfait ; le combat est annulé sans remplaçant annoncé à ce stade (Karaté Bushido, 2 décembre 2026). **Bogdan Ozdoev** et **Assita Ouattara**, également issus de l’émission, restent programmés sur la carte. L’horaire (19 h 30) est celui affiché par le site officiel de la ligue.
 
-Sources : publications officielles de [@ares_fighting](https://x.com/ares_fighting) sur X (26–30 novembre 2026), [Karaté Bushido](https://karatebushido.com/articles/jean-magny-forfait-le-vainqueur-de-larene-ne-fera-pas-ses-debuts-pros-a-lares-46/) (2 décembre 2026), [aresfighting.com](https://www.aresfighting.com/fr/events/), programmation de l’[Adidas Arena](https://www.adidasarena.com/programmation/ares-46--1589) et [Tapology](https://www.tapology.com/fightcenter/promotions/3121-ares-fighting-championship-afc), consultés jusqu’au 3 décembre 2026.
+Sources : publications officielles de [@ares_fighting](https://x.com/ares_fighting) sur X (26 novembre au 3 décembre 2026, dont [Jorand vs Grandjean](https://x.com/ares_fighting/status/2128544251264799161)), [Karaté Bushido](https://karatebushido.com/articles/jean-magny-forfait-le-vainqueur-de-larene-ne-fera-pas-ses-debuts-pros-a-lares-46/) (2 décembre 2026), [aresfighting.com](https://www.aresfighting.com/fr/events/) et programmation de l’[Adidas Arena](https://www.adidasarena.com/programmation/ares-46--1589), consultés jusqu’au 5 décembre 2026.
