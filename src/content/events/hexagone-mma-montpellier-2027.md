@@ -1,16 +1,16 @@
 ---
 title: "Hexagone MMA — Montpellier"
-description: "Soirée de la ligue professionnelle HEXAGONE MMA Winamax, Zénith Sud, Montpellier. Heure et carte pas encore communiquées sur le site officiel."
-date: 2027-01-15T12:00:00+01:00
+description: "HEXAGONE MMA Winamax retrouve le Zénith Sud de Montpellier le 22 octobre 2027, une date reportée par rapport au 15 janvier 2027 initialement prévu. Heure et carte pas encore communiquées."
+date: 2027-10-22T12:00:00+02:00
 timeKnown: false
 city: Montpellier
 venue: Zénith Sud
 organisation: hexagone-mma
 discipline: MMA
 example: false
-tickets: https://www.ticketmaster.fr/fr/manifestation/hexagone-mma-winamax-montpellier-2027-billet/idmanif/648117
+tickets: https://www.talticket.com/evenement/hexagone-mma-montpellier-2027-zenith
 ---
 
-Date, salle et lien de billetterie publiés par la ligue. L’heure de début et la carte des combats ne sont pas encore indiquées sur son site : nous les ajouterons dès leur annonce.
+Le 6 décembre 2026, HEXAGONE MMA a annoncé que la ligue reviendrait à Montpellier « pour la deuxième fois » le **22 octobre 2027**, en remplacement de la date initiale du **15 janvier 2027**, qui ne figure plus dans son calendrier. La ligue précise que les billets achetés pour le 15 janvier 2027 restent valables pour la nouvelle date. Son site officiel indique le Zénith Sud comme salle et un lien de billetterie Tal’Ticket. L’heure de début et la carte des combats n’ont pas encore été communiquées : nous les ajouterons dès leur annonce.
 
-Source : [hexagonemma.fr, onglet « À venir »](https://hexagonemma.fr/evenements/#tab=a-venir), consulté le 17 novembre 2026.
+Sources : publication officielle de [@HexagoneMma](https://x.com/HexagoneMma/status/2129538709150118128) (6 décembre 2026) et [hexagonemma.fr, onglet « À venir »](https://hexagonemma.fr/evenements/#tab=a-venir), consultés le 10 décembre 2026.

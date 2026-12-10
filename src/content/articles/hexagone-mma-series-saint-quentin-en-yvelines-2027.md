@@ -21,7 +21,7 @@ HEXAGONE MMA continue de garnir son calendrier 2027. Jeudi 26 novembre à 20 h 1
 
 La soirée se tiendra sous l’appellation **HEXAGONE MMA Series Winamax**. Comme pour les précédents galas de la gamme *Series*, la billetterie officielle décrit un format en deux temps : une première partie consacrée aux espoirs locaux devant leur public — avec l’objectif de décrocher un contrat sur le circuit principal d’Hexagone MMA Winamax — suivie des combats professionnels de la carte principale.
 
-Aucun combat ni tête d’affiche n’a encore été annoncé pour ce rendez-vous. Cette date s’insère dans un premier trimestre 2027 déjà très chargé pour la ligue, après le Zénith de Paris (8 janvier), Montpellier (15 janvier) et Poitiers (6 février), avant Clermont-Ferrand, Aix-en-Provence et Nantes en avril.
+Aucun combat ni tête d’affiche n’a encore été annoncé pour ce rendez-vous. Cette date s’insère dans un premier trimestre 2027 déjà très chargé pour la ligue, après le Zénith de Paris (8 janvier), Montpellier (15 janvier, date reportée depuis au 22 octobre 2027 par la ligue) et Poitiers (6 février), avant Clermont-Ferrand, Aix-en-Provence et Nantes en avril.
 
 https://x.com/HexagoneMma/status/2126031045191761949
 
