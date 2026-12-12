@@ -20,7 +20,7 @@ video:
 example: false
 ---
 
-*Mis à jour le 11 décembre 2026.* Dernière soirée ARES de l’année, vendredi **11 décembre 2026** à l’**Adidas Arena** de Paris : l’organisation place **Alexis « Barboza » Nicolas** (2-0 en MMA) contre **Bilal Bakhouche-Chareuf** en **main event**, chez les poids welters (−77 kg). Le **co-main event** met en jeu la ceinture vacante des poids pailles (−52 kg) : **Jade Jorand** affronte **Noelle Grandjean**, qui a remplacé la Polonaise **Kinga Jendrasik**. L’affiche officielle d’ARES (3 décembre) leur attribue à chacune un bilan de **5-3-0**.
+*Mis à jour le 12 décembre 2026 : la soirée a eu lieu, tous les résultats sont dans notre article [ARES 46 : Nicolas bat Bakhouche-Chareuf, Jorand championne des −52 kg, Ouattara gagne en 48 secondes](https://habjeb.github.io/Primal-media/actualites/ares-46-resultats-nicolas-jorand-ouattara/).* *Texte d’avant-soirée, mis à jour le 11 décembre 2026.* Dernière soirée ARES de l’année, vendredi **11 décembre 2026** à l’**Adidas Arena** de Paris : l’organisation place **Alexis « Barboza » Nicolas** (2-0 en MMA) contre **Bilal Bakhouche-Chareuf** en **main event**, chez les poids welters (−77 kg). Le **co-main event** met en jeu la ceinture vacante des poids pailles (−52 kg) : **Jade Jorand** affronte **Noelle Grandjean**, qui a remplacé la Polonaise **Kinga Jendrasik**. L’affiche officielle d’ARES (3 décembre) leur attribue à chacune un bilan de **5-3-0**.
 
 ## La carte officielle
 

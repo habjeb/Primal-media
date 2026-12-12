@@ -1,7 +1,7 @@
 ---
-title: "Assita Ouattara fait ses débuts pros ce soir à ARES 46 face à la Brésilienne Jaylane Rebeka Valente"
-description: "Gagnante de L’Arène et championne du monde amateur IMMAF, « Racaillou » dispute son premier combat professionnel ce vendredi 11 décembre à l’adidas arena de Paris, en poids spécifique de 53 kg. Valente remplace Ghita Chafik, forfait."
-pubDate: 2026-12-11T21:30:00+01:00
+title: "Assita Ouattara gagne ses débuts pros par TKO en 48 secondes à ARES 46 face à Jaylane Rebeka Valente"
+description: "Gagnante de L’Arène et championne du monde amateur IMMAF, « Racaillou » a battu la Brésilienne Jaylane Rebeka Valente par TKO au premier round, en 48 secondes selon ARES, pour son premier combat professionnel le 11 décembre à l’adidas arena de Paris."
+pubDate: 2026-12-12T12:10:00+01:00
 author: Rédaction Primal Média
 category: MMA
 format: breve
@@ -22,9 +22,15 @@ video:
 example: false
 ---
 
-*Article rédigé avant le combat : au moment de sa publication, aucun résultat d’Assita Ouattara contre Jaylane Rebeka Valente n’avait été publié par ARES ni confirmé par deux sources fiables.*
+*Mis à jour le 12 décembre 2026 avec le résultat du combat ; l’article avait été rédigé avant la soirée.*
 
-Ce vendredi **11 décembre 2026**, à l’**adidas arena** de Paris, **Assita Ouattara** dispute son **premier combat professionnel** lors d’**ARES 46**. Sur la carte principale de la dernière soirée ARES de l’année, elle affronte la Brésilienne **Jaylane Rebeka Valente**, en **poids spécifique de 53 kg** (« catchweight 53 kg » sur l’affiche officielle).
+Vendredi **11 décembre 2026**, à l’**adidas arena** de Paris, **Assita Ouattara** a remporté son **premier combat professionnel** lors d’**ARES 46** : elle a battu la Brésilienne **Jaylane Rebeka Valente** par **TKO au premier round**. « Assita Ouattara n’aura eu besoin que de **48 secondes** pour décrocher sa première victoire », a écrit ARES sur X. Le combat se disputait sur la carte principale, en **poids spécifique de 53 kg** (« catchweight 53 kg » sur l’affiche officielle).
+
+## Le combat
+
+Selon Dico du Sport, « Racaillou » a pris l’ascendant dès la première accélération puis a forcé l’arbitre à arrêter le combat grâce à son travail de ground-and-pound ; Sherdog parle d’un TKO « par coups de poing et coudes » et chronomètre l’arrêt à **0:49**, quand ARES et ActuMMA donnent **0:48**. Nous suivons ARES. Le résultat (victoire par TKO, round 1) est confirmé par ARES, Boxemag, Dico du Sport, Sherdog et ActuMMA. ARES a également publié le format vidéo [« 48 secondes — Assita Ouattara surclasse son adversaire »](https://www.youtube.com/watch?v=foJvbu7fI1A).
+
+Tous les résultats de la soirée : [ARES 46 : Nicolas bat Bakhouche-Chareuf, Jorand championne des −52 kg, Ouattara gagne en 48 secondes](https://habjeb.github.io/Primal-media/actualites/ares-46-resultats-nicolas-jorand-ouattara/).
 
 ## Une adversaire changée à deux jours du gala
 
@@ -44,24 +50,25 @@ Son **bilan amateur** n’est pas le même selon les sources : l’IMMAF la donn
 
 ## « J’y vais pour voir ce que je vaux »
 
-*En vidéo ci-dessus : l’interview d’Assita Ouattara par Jab Life, publiée le 10 décembre.* Elle y évoque ses débuts professionnels, qu’elle aborde, selon la description de la vidéo, « avec excitation et envie de voir jusqu’où ce parcours peut la mener ».
+*En vidéo ci-dessus : l’interview d’Assita Ouattara par Jab Life, publiée le 10 décembre, avant le combat.* Elle y évoque ses débuts professionnels, qu’elle abordait, selon la description de la vidéo, « avec excitation et envie de voir jusqu’où ce parcours peut la mener ».
 
-ARES a aussi publié un format court consacré au combat :
+Avant la soirée, ARES avait publié un format court consacré au combat :
 
 https://www.youtube.com/shorts/pBx-gKfN398
 
 ## Diffusion
 
-D’après l’affiche officielle d’ARES, la soirée débute à 19 h 30 ; la fin des préliminaires et la carte principale sont diffusées à partir de **20 h 30** sur **Canal+ Sport 360**, et la soirée est aussi proposée sur **UFC Fight Pass** à l’international.
+D’après l’affiche officielle d’ARES, la soirée était diffusée à partir de 19 h 30 pour les préliminaires, puis à partir de **20 h 30** sur **Canal+ Sport 360** pour la fin des préliminaires et la carte principale, et sur **UFC Fight Pass** à l’international.
 
 https://x.com/ares_fighting/status/2130588493038395576
 
 ## Sources
 
-- ARES Fighting Championship sur X : [annonce de la signature d’Assita Ouattara](https://x.com/ares_fighting/status/2119818139164688828) (9 novembre 2026), [Ouattara vs Valente, changement d’adversaire](https://x.com/ares_fighting/status/2130588493038395576) (9 décembre 2026), [rappel du combat](https://x.com/ares_fighting/status/2131028262792954318) (10 décembre 2026) et [affiche de la carte d’ARES 46](https://x.com/ares_fighting/status/2131079993434292290) (10 décembre 2026)
+- ARES Fighting Championship sur X : [victoire de Ouattara, 48 secondes](https://x.com/ares_fighting/status/2131501546412093575) (11 décembre 2026), [annonce de la signature d’Assita Ouattara](https://x.com/ares_fighting/status/2119818139164688828) (9 novembre 2026), [Ouattara vs Valente, changement d’adversaire](https://x.com/ares_fighting/status/2130588493038395576) (9 décembre 2026), [rappel du combat](https://x.com/ares_fighting/status/2131028262792954318) (10 décembre 2026) et [affiche de la carte d’ARES 46](https://x.com/ares_fighting/status/2131079993434292290) (10 décembre 2026)
 - Jab Life (YouTube), [« “J’y vais pour voir ce que je vaux” — Après avoir remporté L’Arène sur Netflix et le titre mondial »](https://www.youtube.com/shorts/1PE__aXSJ88) (10 décembre 2026) ; ARES Fighting Championship (YouTube), [« Assita Ouattara vs Jaylane Valente »](https://www.youtube.com/shorts/pBx-gKfN398)
 - IMMAF, [finales seniors des Mondiaux 2026](https://immaf.org/2026/11/09/2026-immaf-world-championships-senior-finals-deliver-a-thrilling-finish-in-tbilisi/) (9 novembre 2026)
 - *Fight Talk*, [« ARES 46 : Assita Ouattara change d’adversaire à deux jours de ses débuts professionnels »](https://fightalk.fr/assita-ouattara-jaylane-rebeka-valente-remplace-ghita-chafik-ares-46) (9 décembre 2026) ; *Next Fight*, [« Assita Ouattara signe à l’ARES »](https://next-fight.com/fr/news/assita-ouattara-signe-ares-debuts-pro-poids-pailles) (9 novembre 2026) ; *mma-officiel*, [« ARES 46 : Assita Ouattara fait ses débuts pros face à Chafik »](https://mma-officiel.com/ares-46-assita-ouattara-debuts-pro-chafik/) (23 novembre 2026)
+- Résultat : [Dico du Sport](https://dicodusport.fr/blog/alexis-nicolas-encore-victorieux-jade-jorand-reine-des-poids-pailles-le-resume-complet-de-lares-46/), [Boxemag](https://boxemag.ouest-france.fr/mma/ares-46-resultats-complets-soiree/), [Sherdog](https://www.sherdog.com/events/ARES-46-Barboza-vs-BakhoucheChareuf-114552) et [ActuMMA](https://www.actumma.com/ares-46-barboza-vs-bakhouche-chareuf-tous-les-resultats-de-la-soiree/195783/)
 - Bilans de Valente : [Tapology](https://www.tapology.com/fightcenter/bouts/1214624-ares-fc-46-assita-ouattara-vs-jaylane-rebeka-puguinha-valente) et [Boxemag](https://boxemag.ouest-france.fr/combat/assita-ouattara-vs-jaylane-rebeka-valente/)
 
-Pages consultées le 11 décembre 2026.
+Pages consultées du 11 au 12 décembre 2026.

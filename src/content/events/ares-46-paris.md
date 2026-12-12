@@ -1,8 +1,7 @@
 ---
 title: "ARES 46 — Paris"
-description: "Dernière soirée ARES de 2026 à l’Adidas Arena, vendredi 11 décembre : Alexis « Barboza » Nicolas contre Bilal Bakhouche-Chareuf en main event, Jade Jorand contre Noelle Grandjean pour le titre des −52 kg, et dix combats au total, dont les débuts pros d’Assita Ouattara face à Valente."
+description: "Alexis « Barboza » Nicolas bat Bilal Bakhouche-Chareuf à l’unanimité, Jade Jorand devient la première championne des −52 kg d’ARES par TKO au round 2, Assita Ouattara et Bogdan Ozdoev gagnent pour leurs débuts : les dix résultats de la soirée du 11 décembre à l’adidas arena."
 date: 2026-12-11T19:30:00+01:00
-headline: "Alexis Nicolas vs Bilal Bakhouche-Chareuf · Jade Jorand vs Noelle Grandjean pour le titre"
 city: Paris
 venue: Adidas Arena
 organisation: ares-fighting
@@ -17,41 +16,71 @@ fights:
     red: Alexis Nicolas
     redRecord: "2-0"
     blue: Bilal Bakhouche-Chareuf
+    winner: red
+    method: Décision unanime
     main: true
   - weightClass: "Poids pailles (−52 kg) · titre ARES · co-main event"
     red: Jade Jorand
     redRecord: "5-3"
     blue: Noelle Grandjean
     blueRecord: "5-3"
+    winner: red
+    method: TKO
+    round: 2
   - weightClass: "Poids légers (−70 kg)"
     red: Andrii Misiuk
     blue: Giresse Tsagué
+    winner: red
+    method: Décision unanime
   - weightClass: "Poids légers (−70 kg)"
     red: Bogdan Ozdoev
     blue: Axel Djarallah
+    winner: red
+    method: TKO (3:35)
+    round: 1
   - weightClass: "Poids spécifique (53 kg)"
     red: Assita Ouattara
     blue: Valente
+    winner: red
+    method: TKO (0:48)
+    round: 1
   - weightClass: "Poids pailles (−52 kg)"
     red: Maria Guedez Jr.
     blue: Natasha Pazarioti
+    winner: red
+    method: Soumission (clé de bras)
+    round: 2
   - weightClass: "Poids moyens (−84 kg) · préliminaires"
     red: Ale Donatello
     redRecord: "2-1"
     blue: Khamzat Akhmadov
     blueRecord: "2-1"
+    winner: blue
+    method: TKO
+    round: 1
   - weightClass: "Poids plumes (−66 kg) · préliminaires"
     red: Akram Nasri
     redRecord: "3-1"
     blue: Ludovic Agoué
     blueRecord: "0-2"
+    winner: red
+    method: Soumission (guillotine)
+    round: 1
   - weightClass: "Poids spécifique (86 kg) · préliminaires"
     red: Alou Camara
     blue: Arthur Polidoro
+    winner: red
+    method: TKO
+    round: 1
   - weightClass: "Poids moyens · préliminaires"
     red: Kevin Czernik
     blue: Steven Mendes Furtado
+    winner: blue
+    method: Soumission (étranglement arrière)
+    round: 1
 ---
+
+**Résultats** : tous les résultats sont détaillés dans notre article [ARES 46 : Nicolas bat Bakhouche-Chareuf, Jorand championne des −52 kg, Ouattara gagne en 48 secondes](https://habjeb.github.io/Primal-media/actualites/ares-46-resultats-nicolas-jorand-ouattara/). Les bilans affichés dans le tableau sont ceux d’avant la soirée ; les temps ne sont indiqués que lorsque deux sources concordent. Sources des résultats : publications d’ARES sur X et YouTube, Dico du Sport, Boxemag, Sherdog et ActuMMA (12 décembre 2026).
 
 ARES boucle son année 2026 à l’Adidas Arena, trois semaines après ARES 45. La soirée est menée par **Alexis « Barboza » Nicolas** (2-0) contre **Bilal Bakhouche-Chareuf**, avec en co-main event la ceinture vacante des poids pailles féminins : **Jade Jorand** (5-3) affronte **Noelle Grandjean** (5-3), qui a remplacé la Polonaise **Kinga Jendrasik** (annonce et affiche officielles d’ARES du 3 décembre, rappel du co-main event le 10 décembre).
 
