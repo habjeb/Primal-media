@@ -2,6 +2,8 @@
 title: "PFL Lyon"
 description: "Taylor Lapilus contre Mitch McKee pour le premier titre mondial PFL des poids coqs, à la LDLC Arena. Dernière soirée sous la bannière PFL."
 date: 2026-12-19T17:00:00+01:00
+timeKnown: true
+headline: "Taylor Lapilus vs Mitch McKee"
 city: Lyon
 venue: LDLC Arena
 organisation: pfl
@@ -10,7 +12,7 @@ example: false
 tickets: https://pfl.info/lyon
 broadcast:
   when: "samedi 19 décembre : préliminaires à 17 h, carte principale à 21 h (heure de Paris)"
-  channel: "RMC Sport 1 et RMC Sport Twitch (préliminaires sur RMC Sport Twitch)"
+  channel: "RMC Sport 1 (à partir de 20 h 30) et chaîne Twitch de RMC Sport (préliminaires)"
 fights:
   - weightClass: "Poids coqs (−61 kg) · titre mondial PFL"
     red: Taylor Lapilus
@@ -56,8 +58,8 @@ fights:
   - weightClass: "Poids coqs (−61 kg)"
     red: Mauricio Partida
     redRecord: "11-0"
-    blue: Jan Cieplowski
-    blueRecord: "11-1"
+    blue: Luciano Pereira
+    blueRecord: "16-1"
   - weightClass: "Poids plumes (−66 kg)"
     red: Brandon Brachet
     redRecord: "9-1"
@@ -91,6 +93,10 @@ Au programme aussi : Abdoul « Lazy King » Abdouraguimov contre Andreeas Binder
 
 C’est la dernière soirée organisée sous le nom PFL : à partir du 1ᵉʳ janvier 2027, les événements de la ligue passent sous la bannière Most Valuable Promotions (MVP).
 
+**Changement sur les préliminaires :** le 9 décembre, la PFL a annoncé le forfait du Polonais Jan Cieplowski. Il est remplacé par **Luciano Pereira** face à Mauricio Partida chez les poids coqs (16-1 selon Boxemag).
+
+**Diffusion en France :** préliminaires à partir de 17 h sur la chaîne Twitch de RMC Sport, puis RMC Sport 1 dès 20 h 30 pour une carte principale lancée à 21 h, selon Boxemag. Le combat de Lapilus contre McKee est prévu en cinq rounds. Notre [avant-combat complet](https://habjeb.github.io/Primal-media/actualites/pfl-lyon-lapilus-mckee-atangana-battle-avant-combat/) détaille la carte.
+
 Les cinq premiers combats de la liste forment la carte principale, les neuf suivants les préliminaires. Catégories converties depuis les limites américaines (135 lb = 61 kg, 145 lb = 66 kg, 155 lb = 70 kg, 170 lb = 77 kg, 185 lb = 84 kg, 205 lb = 93 kg, 115 lb = 52 kg).
 
-Source : [communiqué de la PFL du 23 novembre 2026](https://pflmma.com/news/pfl-lyon-full-card-confirmed-for-december-19-at-ldlc-arena), consulté le 27 novembre 2026.
+Sources : [communiqué de la PFL du 23 novembre 2026](https://pflmma.com/news/pfl-lyon-full-card-confirmed-for-december-19-at-ldlc-arena), consulté le 27 novembre 2026 ; [publication officielle de la PFL sur X](https://x.com/PFLMMA/status/2130748083105353847) (9 décembre 2026) ; Boxemag, [carte complète du PFL Lyon](https://boxemag.ouest-france.fr/mma/pfl-lyon-lapilus-mckee-atangana-battle-carte-complete/) (14 décembre 2026), consulté le 17 décembre 2026.

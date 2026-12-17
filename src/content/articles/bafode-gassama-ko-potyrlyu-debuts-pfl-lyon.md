@@ -27,6 +27,8 @@ Avant ses débuts en PFL, **Bafodé Gassama** (4-0 selon la carte officielle de 
 
 La PFL a officialisé ce combat le 24 octobre, puis l’a confirmé dans sa carte complète du 23 novembre. La soirée lyonnaise, dernière organisée sous la bannière PFL avant le passage à Most Valuable Promotions le 1er janvier 2027, commencera à 17 h (heure de Paris) sur RMC Sport Twitch, avant la carte principale à 21 h sur RMC Sport 1.
 
+Toute la carte, les déclarations d’avant-combat et les horaires sont dans notre [avant-combat du PFL Lyon](https://habjeb.github.io/Primal-media/actualites/pfl-lyon-lapilus-mckee-atangana-battle-avant-combat/).
+
 ## Sources
 
 - HEXAGONE MMA Winamax (YouTube), [« Bafodé Gassama vs Valik Potyrlyu : Le KO SPECTACULAIRE du FUTUR du PFL et des lourd légers français »](https://www.youtube.com/watch?v=PdbZ943cuDg)

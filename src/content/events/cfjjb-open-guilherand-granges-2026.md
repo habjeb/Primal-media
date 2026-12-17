@@ -1,6 +1,6 @@
 ---
 title: "Open de Guilherand-Granges (CFJJB)"
-description: "Open de jiu-jitsu brésilien de la CFJJB à Guilherand-Granges (Ardèche), face à Valence : gi le samedi 12 décembre, no-gi le dimanche 13 décembre 2026."
+description: "Open de jiu-jitsu brésilien de la CFJJB à Guilherand-Granges (Ardèche), face à Valence, les 12 et 13 décembre 2026. UNIK remporte le classement par équipes en gi, Ghost Arena en no-gi."
 date: 2026-12-12T12:00:00+01:00
 timeKnown: false
 headline: "Gi le samedi 12 décembre · no-gi le dimanche 13 décembre"
@@ -19,4 +19,6 @@ La **CFJJB** organise l’**Open de Guilherand-Granges** (Ardèche) les **12 et 
 
 **Jour de compétition** : les athlètes doivent être prêts 90 minutes avant leur premier combat ; la pesée officielle a lieu juste avant le premier combat de la catégorie. Les trois premiers de chaque catégorie reçoivent une médaille et les trois meilleurs clubs et équipes (gi, no-gi, kids) un trophée. Les pages consultées ne précisent ni l’accès du public ni une retransmission.
 
-Sources : CFJJB, pages officielles de l’[Open de Guilherand-Granges — gi](https://cfjjb.com/competitions/info/c32b6717-1ef6-4ef6-913e-56c27189090e/adulte-gi) et [no-gi](https://cfjjb.com/competitions/info/3596ae7b-b800-45b5-b8b5-7a1a6ed10a08/adulte-nogi), [liste des participants gi](https://cfjjb.com/competitions/c32b6717-1ef6-4ef6-913e-56c27189090e/gi/adults/participants) et [calendrier des compétitions](https://cfjjb.com/competitions/calendrier-competitions) ; [Base JJB](https://basejjb.fr/competitions/), consultés le 11 décembre 2026.
+**Résultats.** En gi, **Léon Larman** (UNIK) remporte les super-lourds et l’absolute ceinture noire adulte, devant **Witalo Lima de Freitas** (AJP), vainqueur des légers ; **UNIK** termine en tête des équipes (232 points) devant ICON Jiu Jitsu France (167) et Aranha (78). En no-gi, **Damien Migai** (Limitless BJJ) gagne les super-lourds et l’absolute ceinture noire adulte, devant **Adilio Correia** (Ghost Arena) ; **Ghost Arena** remporte le classement par équipes (120 points) devant UNIK (117) et Limitless BJJ (79). Détails dans [notre article](https://habjeb.github.io/Primal-media/actualites/open-guilherand-granges-cfjjb-gi-samedi-no-gi-dimanche/).
+
+Sources : CFJJB, pages officielles de l’[Open de Guilherand-Granges — gi](https://cfjjb.com/competitions/info/c32b6717-1ef6-4ef6-913e-56c27189090e/adulte-gi) et [no-gi](https://cfjjb.com/competitions/info/3596ae7b-b800-45b5-b8b5-7a1a6ed10a08/adulte-nogi), [liste des participants gi](https://cfjjb.com/competitions/c32b6717-1ef6-4ef6-913e-56c27189090e/gi/adults/participants) et [calendrier des compétitions](https://cfjjb.com/competitions/calendrier-competitions), résultats [gi](https://cfjjb.com/competitions/c32b6717-1ef6-4ef6-913e-56c27189090e/gi/adults/resultats) et [no-gi](https://cfjjb.com/competitions/3596ae7b-b800-45b5-b8b5-7a1a6ed10a08/nogi/adults/resultats) ; [Base JJB](https://basejjb.fr/competitions/), consultés les 11 et 17 décembre 2026.

@@ -37,7 +37,7 @@ https://x.com/ares_fighting/status/2130588493038395576
 
 ## ARES 47 : Marseille accueille Antoine vs Dubaczynski, Vienot vs Title Chai et d’autres affiches
 
-Le samedi 16 janvier 2027, ARES lancera sa saison 2027 au Palais des Sports de Marseille. La tête d’affiche oppose le champion invaincu **Walid Masmoudi** (5-0) à **Ghilas Oudelha** (16-8) pour la ceinture des poids légers (−70 kg).
+Le samedi 16 janvier 2027, ARES lancera sa saison 2027 au Palais des Sports de Marseille. La tête d’affiche oppose le champion invaincu **Walid Masmoudi** (5-0) à **Ghiles Oudelha** (16-8) pour la ceinture des poids légers (−70 kg).
 
 En complément, l’organisation a officialisé notamment : **Dylan « Joy Boy » Antoine** (0-1) contre le Polonais **Patryk Dubaczynski** (0-0, débuts professionnels selon l’affiche officielle) chez les poids légers (−70 kg) ; **Jimmy Vienot** (3-1, deux KO/TKO) contre **Title Chai** (4-4-1) chez les poids welters (−77 kg) ; le Marseillais **Vincent « The Warrior » Del Guerra** (35-22-1) contre le Néerlandais **Chequina Noso Pedro** (10-5) en poids intermédiaire à 80 kg ; **Melissa Nebbache** (3-1) face à **Lucie Ricignuolo** (3-4 selon le visuel officiel d’ARES) chez les poids mouches ; **Abdoulaye Dione** (2-2, deux soumissions) contre **Ulysse Ndong** (3-2, deux KO/TKO) chez les poids plumes (−66 kg) ; et les débuts de **Corentin Roux** (2-0) face à **Ibrahima N’diaye** (3-3) en poids coqs (−61 kg). Tapology et Sherdog mentionnent également un deuxième combat de titre, chez les poids mouches, entre **Akhmed Amaev** (6-0) et **Sami Yahia** (14-6), non encore relayé dans les visuels récents de l’organisation.
 
