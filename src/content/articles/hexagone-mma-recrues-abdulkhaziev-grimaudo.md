@@ -31,13 +31,17 @@ https://x.com/HexagoneMma/status/2130330025895539178
 
 ## Mani Grimaudo, un grappleur de l’équipe de France
 
-Le même jour, la ligue a également annoncé le Français **Mani Grimaudo**, présenté comme un « crack » qui « a terrorisé les amateurs avec ses soumissions ». Il compte **18 victoires pour 2 défaites** en amateur, a fait partie de l’équipe de France de grappling en 2024, est vice-champion d’Europe de JJB 2024, champion de France 2025 et champion d’Europe IMMAF 2026. Ni date, ni adversaire, ni catégorie n’ont été annoncés pour ses débuts professionnels.
+Le même jour, la ligue a également annoncé le Français **Mani Grimaudo**, présenté comme un « crack » qui « a terrorisé les amateurs avec ses soumissions ». Il compte **18 victoires pour 2 défaites** en amateur, a fait partie de l’équipe de France de grappling en 2024, est vice-champion d’Europe de JJB 2024, champion de France 2025 et champion d’Europe IMMAF 2026. Au moment de l’annonce, ni date, ni adversaire, ni catégorie n’avaient été communiqués pour ses débuts professionnels.
+
+**Mise à jour du 17 décembre :** le **16 décembre**, HEXAGONE MMA a annoncé que Mani Grimaudo fera ses débuts professionnels le **8 janvier 2027** au **Zénith Paris – La Villette** (Hexagone MMA 50), face à **Harouna Keita**, ceinture noire de judo et vice-champion d’Afrique de jiu-jitsu, qui débute lui aussi chez les pros. La catégorie n’a pas été précisée. [Toutes les nouvelles affiches d’Hexagone MMA 50](https://habjeb.github.io/Primal-media/actualites/hexagone-mma-50-dacher-keita-vidal-santos-grimaudo/).
+
+https://x.com/HexagoneMma/status/2133189774433280316
 
 https://x.com/HexagoneMma/status/2130320988210434250
 
 ## Sources
 
-- Publications officielles de [@HexagoneMma](https://x.com/HexagoneMma) sur X : [Abdulkhaziev, recrue en −77 kg](https://x.com/HexagoneMma/status/2129954705186959438) (7 décembre 2026), [Abdulkhaziev vs Eliot](https://x.com/HexagoneMma/status/2130330025895539178) (8 décembre 2026) et [Mani Grimaudo](https://x.com/HexagoneMma/status/2130320988210434250) (8 décembre 2026)
+- Publications officielles de [@HexagoneMma](https://x.com/HexagoneMma) sur X : [Abdulkhaziev, recrue en −77 kg](https://x.com/HexagoneMma/status/2129954705186959438) (7 décembre 2026), [Abdulkhaziev vs Eliot](https://x.com/HexagoneMma/status/2130330025895539178) (8 décembre 2026) [Mani Grimaudo](https://x.com/HexagoneMma/status/2130320988210434250) (8 décembre 2026) et [Grimaudo vs Harouna Keita](https://x.com/HexagoneMma/status/2133189774433280316) (16 décembre 2026)
 - [Billetterie officielle Tal’Ticket du 6 février 2027](https://www.talticket.com/evenement/hexagone-mma-winamax-poitiers-2027)
 
-Pages consultées le 10 décembre 2026.
+Pages consultées le 10 décembre 2026, mise à jour le 17 décembre 2026.

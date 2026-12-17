@@ -42,6 +42,16 @@ https://x.com/HexagoneMma/status/2129538709150118128
 
 https://x.com/HexagoneMma/status/2130290802924421123
 
+## Toulouse, Paris et Rennes : les salles confirmées
+
+**Mise à jour du 17 décembre.** La ligue a depuis précisé les salles de trois dates déjà inscrites sur son calendrier. Le **11 décembre**, elle a annoncé son retour à **Toulouse** le **24 septembre 2027** au **Zénith Toulouse Métropole**. Le **15 décembre**, elle a confirmé qu’elle retrouverait **Rennes** le **19 novembre 2027** à la **Glaz Arena**, où elle a clôturé sa saison 2026 avec la finale du tournoi à 100 000 €. Le **16 décembre**, elle a fixé son rendez-vous parisien du **1er octobre 2027** au **Zénith Paris – La Villette**. Ni l’horaire ni les combats n’ont été communiqués pour ces trois soirées.
+
+https://x.com/HexagoneMma/status/2131336500604293300
+
+https://x.com/HexagoneMma/status/2132802654820581513
+
+https://x.com/HexagoneMma/status/2133193372151984616
+
 ## Yoan Morero (15-3 amateur) rejoint l’organisation
 
 La veille, le 1er décembre, la ligue a officialisé la signature d’un contrat professionnel multifight pour **Yoan Morero**. Passé par l’émission *L’Arène* sur Netflix, le Français arrive avec un bilan amateur de **15 victoires pour 3 défaites**, marqué notamment par un titre au Coliseum, un titre de champion de France 2025 et une médaille de bronze aux championnats du monde IMMAF 2025. Aucune date ni adversaire n’a encore été communiqué pour ses débuts dans la cage.
@@ -50,7 +60,7 @@ https://x.com/HexagoneMma/status/2127714178181787987
 
 ## Sources
 
-- Publications officielles de [@HexagoneMma](https://x.com/HexagoneMma) sur X : Rouen, Zénith ([8 décembre 2026](https://x.com/HexagoneMma/status/2130290802924421123)), Montpellier reporté au 22 octobre ([6 décembre 2026](https://x.com/HexagoneMma/status/2129538709150118128)), première à Montbéliard, L’Axone ([4 décembre 2026](https://x.com/HexagoneMma/status/2128851056499048589)), bilan 2026 et calendrier 2027 ([2 décembre 2026](https://x.com/HexagoneMma/status/2128173272260829303)) et signature de Yoan Morero ([1er décembre 2026](https://x.com/HexagoneMma/status/2127714178181787987))
+- Publications officielles de [@HexagoneMma](https://x.com/HexagoneMma) sur X : Paris, Zénith Paris – La Villette ([16 décembre 2026](https://x.com/HexagoneMma/status/2133193372151984616)), Rennes, Glaz Arena ([15 décembre 2026](https://x.com/HexagoneMma/status/2132802654820581513)), Toulouse, Zénith Toulouse Métropole ([11 décembre 2026](https://x.com/HexagoneMma/status/2131336500604293300)), Rouen, Zénith ([8 décembre 2026](https://x.com/HexagoneMma/status/2130290802924421123)), Montpellier reporté au 22 octobre ([6 décembre 2026](https://x.com/HexagoneMma/status/2129538709150118128)), première à Montbéliard, L’Axone ([4 décembre 2026](https://x.com/HexagoneMma/status/2128851056499048589)), bilan 2026 et calendrier 2027 ([2 décembre 2026](https://x.com/HexagoneMma/status/2128173272260829303)) et signature de Yoan Morero ([1er décembre 2026](https://x.com/HexagoneMma/status/2127714178181787987))
 - Calendrier sur [hexagonemma.fr](https://www.hexagonemma.fr/evenements/) et [billetterie officielle Tal’Ticket](https://www.talticket.com/evenement/hexagone-mma-series-winamax-montbeliard-axone)
 
-Pages consultées du 3 au 10 décembre 2026.
+Pages consultées du 3 au 17 décembre 2026.
