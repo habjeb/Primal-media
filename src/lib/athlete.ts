@@ -52,7 +52,7 @@ export function bareRecord(profile: FeedAthlete): string {
 export function athleteLede(profile: FeedAthlete): string {
   const palmares = profile.recordScope === 'amateur' ? 'palmarès amateur' : profile.recordScope === 'pro' ? 'palmarès pro' : 'palmarès';
   const club = profile.team ? `, ${profile.team}` : '';
-  return `${profile.discipline}, ${profile.weightClass.toLowerCase()}${club} : ${profile.name} combat pour ${profile.org.name}, avec un ${palmares} de ${bareRecord(profile)}.`;
+  return `${profile.discipline}, ${profile.weightClass.toLowerCase()}${club} : ${profile.name} affiche un ${palmares} de ${bareRecord(profile)} et a combattu chez ${profile.org.name}.`;
 }
 
 export function plural(n: number, word: string): string {
